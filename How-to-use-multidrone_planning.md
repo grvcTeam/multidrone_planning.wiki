@@ -30,4 +30,8 @@ Each column allows to set: x_pose y_pose z_pose roll pitch yaw velocity
 
 # Multidrone System
 
+TODO
+
 # Dashboard Interface
+
+TODO
