@@ -1,4 +1,4 @@
-**multidrone_planning** runs autonomous cinematography missions with a team of drones. The system allows media directors to design missions involving different types of shots with one or multiple cameras, running sequentially or concurrently.
+**multidrone_planning** runs autonomous cinematography missions with a team of drones. The system allows media directors to run missions involving different types of shots with one or multiple cameras, running sequentially or concurrently.
 
 # Simulation Environment
 
@@ -39,7 +39,7 @@ roslaunch multidrone_planning multidrone_full_system_2.launch
 
 # Dashboard Interface
 
-Our system is ready to interface with a graphical tool for human-computer interaction between media end-users and the rest of the system. This component allows the director to design cinematography missions, including all shot descriptions and their triggering Events, when needed. This module is out of the scope of this repository, even so, we include a node that allows to run preconfigure missions. You can run our dashboard:
+Our system is ready to interface with a graphical tool for human-computer interaction between media end-users and the rest of the system. This component allows the director to design cinematography missions, including all shot descriptions and their triggering Events, when needed. This module is out of the scope of this repository, even so, we include a node that allows to run preconfigure missions. You can run our dashboard interface:
 
 ```
 roslaunch multidrone_planning pydashboard_karting.launch
