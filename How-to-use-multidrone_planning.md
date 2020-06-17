@@ -48,7 +48,7 @@ There are several options that you will have to choose in the following order in
 
 1. Event enrollment: there are several preconfigured events that you can enroll through this option. If you can configure your own event, you will have to add a xml configuration file to `dashboard_interface/xml/XMLs/events`. For instance, to enroll the START_RACE event, type `1-enter-4-enter`
 
-2. Mission enrollment: there are several preconfigured missions in our repository that are available to choose through this option. If you can configure your own mission, you will have to add a XML configuration file to `dashboard_interface/xml/XMLs/missions`. For instance, to run a lateral shot and a chase with two drones, press 2-enter-17-enter`
+2. Mission enrollment: there are several preconfigured missions in our repository that are available to choose through this option. If you can configure your own mission, you will have to add a XML configuration file to `dashboard_interface/xml/XMLs/missions`. For instance, to run a lateral shot and a chase with two drones, press `2-enter-17-enter`
 
 3. Validate Mission: it is necessary to validate the mission as the next step. It simulates the supervisor action. Press `3-enter`to validate.
 
