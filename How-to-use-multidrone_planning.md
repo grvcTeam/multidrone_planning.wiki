@@ -2,7 +2,7 @@
 
 # Simulation Environment
 
-In our repository, we have launchers that allow the user to launch the complete system. The multidrone_simulator package allows launching several environments and a dynamic target that we can control. For instance, if you want to launch our experiment site environment with two drones and a human target:
+In our repository, we have launchers that allow the user to launch the complete system. The multidrone_simulator package allows launching several environments and a dynamic target that we can control. For instance, if you want to launch our experiment site environment with two drones and a human target, you can type:
 
 `roslaunch multidrone_planning simulator_karting_2.launch`
 
@@ -30,8 +30,25 @@ Each column allows to set: x_pose y_pose z_pose roll pitch yaw velocity
 
 # Multidrone System
 
-TODO
+If you want to run the full system for two drones, you can launch:
+
+```
+roslaunch multidrone_planning multidrone_full_system_2.launch 
+```
+
 
 # Dashboard Interface
 
-TODO
+Our system is ready to interface with a graphical tool for human-computer interaction between media end-users and the rest of the system. This component allows the director to design cinematography missions, including all shot descriptions and their triggering Events, when needed. This module is out of the scope of this repository, even so, we include a node that allows to run preconfigure missions. You can run our dashboard:
+
+```
+roslaunch multidrone_planning pydashboard_karting.launch
+```
+There are several options that you will have to choose in the following order in order to run a mission:
+
+1. Event enrollment: there are several preconfigured events that you can enroll through this option. If you can configure your own event, you will have to add a xml configuration file to `dashboard_interface/xml/XMLs/events`
+
+2. Mission enrollment: there are several preconfigured missions in our repository that are available to choose through this option. If you can configure your own mission, you will have to add a XML configuration file to `dashboard_interface/xml/XMLs/missions`
+
+3. Validate Mission: it is necessary to validate the mission as the next step. It simulates the supervisor action.
+
