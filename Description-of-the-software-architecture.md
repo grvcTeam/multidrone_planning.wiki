@@ -1,6 +1,6 @@
 # Mission Controller
 
-This is the core of the MULTIDRONE system, receiving the missions from the Director’s Dashboard, planning the mission and sending the corresponding tasks to each drone while monitoring the execution. It can be divided into different parts:
+This is the core of the MultiDrone system, receiving the missions from the Director’s Dashboard, planning the mission and sending the corresponding tasks to each drone while monitoring the execution. It can be divided into different parts:
 
 ## Interface with Dashboard
 
@@ -47,7 +47,7 @@ A Teensy LC board provides the core of the hardware pipeline for the camera and 
 
 The UAL (UAV Abstraction Layer) is in charge of abstracting the user from the drone hardware, interfacing with the autopilot commands. This module is able to provide drone positioning in a standard format regardless of the underlying autopilot, as well as to receive and execute navigation commands such as land, take-off, go to waypoint, set velocity, etc.
 
-This module is available in a different [repository](https://github.com/grvcTeam/grvc-ual )
+This module is available in a different [repository](https://github.com/grvcTeam/grvc-ual ).
 
 
 
