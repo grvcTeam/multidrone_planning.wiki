@@ -1,7 +1,7 @@
-Welcome to the documentation page of the multidrone_planning repository. Read the following sections for a detailed description of the system and testing examples.
+Welcome to the documentation page of the _multidrone_planning_ repository. Read the following sections for a detailed description of the software architecture and some testing examples.
 
-* [System description](https://github.com/grvcTeam/multidrone_planning/wiki/System-Description)
-* [How to use multidrone planning](https://github.com/grvcTeam/multidrone_planning/wiki/How-to-use-multidrone_planning)
+* [Description of the architecture](https://github.com/grvcTeam/multidrone_planning/wiki/System-Description)
+* [How to use the system](https://github.com/grvcTeam/multidrone_planning/wiki/How-to-use-multidrone_planning)
 
 
 
