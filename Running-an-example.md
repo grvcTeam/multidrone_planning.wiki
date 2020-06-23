@@ -1,4 +1,4 @@
-**multidrone_planning** runs autonomous cinematography missions with a team of drones. The system allows media directors to run missions involving different types of shots with one or multiple cameras, running sequentially or concurrently.
+This system is able to run autonomous cinematography missions with a team of drones. It allows media directors to run missions involving different types of shots with one or multiple cameras, running sequentially or concurrently.
 
 # Simulation Environment
 
