@@ -1,16 +1,16 @@
 This system is able to run autonomous cinematography missions with a team of drones. It allows media directors to run missions involving different types of shots with one or multiple cameras, running sequentially or concurrently.
 
-# Simulation Environment
+## Simulation Environment
 
 The repository includes launchers to run the complete system. The _multidrone_simulator_ package allows one to launch several environments and a dynamic target to be filmed that can be controlled manually. For instance, if you want to launch an experiment site environment with two drones and a human target, you can type:
 
 `roslaunch multidrone_planning simulator_karting_2.launch`
 
-## Target Control
+### Target Control
 
 The target has two modes that allow controlling its trajectory. You can select the mode through the `keyboard` parameter in `target_node.launch`:
 
-### Keyboard = true
+#### Keyboard = true
 
 This mode allows you to move the target through the keyboard.
 
@@ -21,14 +21,14 @@ This mode allows you to move the target through the keyboard.
 * Use J-K to move the orientation of the target
 * Press b to quit"
 
-### Keyboard = false 
+#### Keyboard = false 
 
 This mode allows you to move the target through a trajectory file. You can modify it in  `multidrone_simulator/models/target/trajectory/trajectory.txt`
 
 Each column indicates a waypoint: x_pose y_pose z_pose roll pitch yaw velocity
 
 
-# MultiDrone System
+## MultiDrone System
 
 If you want to run the full system for two drones, you can launch:
 
@@ -37,7 +37,7 @@ roslaunch multidrone_planning multidrone_full_system_2.launch
 ```
 
 
-# Dashboard Interface
+## Dashboard Interface
 
 The system is ready to interface with the Dashboard, a graphical tool for human-computer interaction between media end-users and the rest of the system. This component allows the director to design cinematography missions, including all shot descriptions and their triggering Events, when needed. This module is out of the scope of this repository, but even so, an auxiliary node is included to run pre-configured missions. You can run this Dashboard interface with:
 
