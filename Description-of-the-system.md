@@ -32,11 +32,11 @@ The Action Executor runs on board each drone and is responsible for executing th
 
 * Gimbal Control: When the shooting action is specified, the user determines whether the gimbal tracks a GPS or a visual target. In GPS tracking, position measurements for both the drone and target together with attitude measurements for the gimbal are used to compute the relative attitude error, whereas tracking based on vision uses the image error directly. For both cases, a feedback law based on the attitude error is used to compute angular velocity commands sent to the Gimbal Camera Interface module. 
 
-* Camera Control: This submodule is responsible for remotely changing the camera focus and zoom settings. Focus updates are triggered by either the Auto-Focus Assist module or manually by the director through the Dashboard. In contrast, the zoom controller is always running when the gimbal is performing visual tracking. 
+* Camera Control: This submodule is responsible for remotely changing the camera focus and zoom settings, as well as start/stop recording. Focus updates are triggered by either the Auto-Focus Assist module or manually by the director through the Dashboard. In contrast, the zoom controller is always running when the gimbal is performing visual tracking. 
 
 ## Gimbal Camera Interface
 
-The Gimbal Camera Interface implements the communication bridge between the Action Executor and the gimbal hardware. It connects to the gimbal through a serial communication (UART), sending the velocity commands and retrieving its status: motor angles and speed and gimbal orientation, as well as other low-level parameters. For compactness, it comprises the interactions with both the gimbal and camera. If desired, two nodes can also be launched separately. At any moment during the mission, the gimbal backup pilot can get control over the gimbal to change any camera setting or to manually control the gimbal, with the possibility of switching back to automatic mode.
+The Gimbal Camera Interface implements the communication bridge between the Action Executor and the gimbal hardware. It connects to the gimbal through a serial communication (UART), sending the velocity commands and retrieving its status: motor angles and speed and gimbal orientation, as well as other low-level parameters. For compactness, it comprises the interactions with both the gimbal and camera. If desired, two nodes can also be launched separately. At any moment during the mission, the gimbal backup pilot can get manual control over the gimbal, with the possibility of switching back to automatic mode. Camera settings (white balance, ISO, etc.) can be changed when the automatic mode is selected. 
 
 ### Microcontroller Board for Gimbal Camera Interface
 
