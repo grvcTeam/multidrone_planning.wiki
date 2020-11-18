@@ -27,6 +27,8 @@ This mode allows you to move the target through a trajectory file. You can modif
 
 Each column indicates a waypoint: x_pose y_pose z_pose roll pitch yaw velocity
 
+To command the target to start following its trajectory: `rosservice call /target_node/start_trajectory "{}"`
+
 
 ## MultiDrone System
 
